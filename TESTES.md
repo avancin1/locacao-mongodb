@@ -10,9 +10,9 @@ Java 17, Maven, Eclipse e MongoDB. Utilizar um banco de testes separado dos dado
 
 | Teste | O que fazer | Resultado esperado | Resultado |
 |---|---|---|---|
-| Inicialização | Abrir o sistema e conferir as três coleções | Exibir o nome do sistema, integrantes e quantidade de documentos | aprovado |
-| Cadastro | Inserir um cliente, um veículo e uma locação vinculada a eles | Documentos gravados e opção de continuar ou voltar ao menu | aprovado |
-| Validação | Tentar cadastrar um cliente com CPF repetido, um veículo com placa repetida e uma locação com cliente ou veículo inexistente | Impedir cadastro inválido | aprovado |
+| Inicialização | Abrir o sistema e conferir as três coleções | Exibir o nome do sistema, integrantes e quantidade de documentos | Aprovado |
+| Cadastro | Inserir um cliente, um veículo e uma locação vinculada a eles | Documentos gravados e opção de continuar ou voltar ao menu | Aprovado |
+| Validação | Tentar cadastrar um cliente com CPF repetido, um veículo com placa repetida e uma locação com cliente ou veículo inexistente | Impedir cadastro inválido | Aprovado |
 | Atualização | Selecionar um documento de cada coleção pelo ID e alterar seus dados | Exibir o documento atualizado e perguntar se deseja continuar | Aprovado |
 | Cancelamento | Selecionar um documento para remoção e responder não à confirmação | Manter o documento | Aprovado |
 | Integridade | Tentar remover cliente ou veículo com locação vinculada e recusar a remoção em cascata | Preservar os documentos vinculados | Aprovado |
