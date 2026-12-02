@@ -180,23 +180,6 @@ Ana Julia Alvarenga Avancini
 
 Dayane Bernardo Rinaldi## Contribuições
 
-## Contribuições
-**Dayane Bernardo Rinaldi**
-- Estrutura inicial do projeto (Maven, `.gitignore`, `.env.example`)
-- Scripts SQL da C2 e diagrama relacional
-- Conexão com o MongoDB e com o PostgreSQL (`conexion/`)
-- Classes de modelo: Cliente, Veiculo e Locacao (`model/`)
-- Utilitários de entrada, formulários, menus, tabelas e splash screen (`utils/`)
-- Script de criação das coleções e script de migração PostgreSQL → MongoDB (`scripts/`)
-
-**Ana Julia Alvarenga Avancini**
-- Classes controladoras com os comandos MongoDB de cada coleção (`controller/`)
-- Fluxos de inserir, remover e atualizar documentos (`interfaces/`)
-- Listagens dos documentos para seleção
-- Relatórios de sumarização e de junção (`reports/`)
-- Classe principal com o menu do sistema (`Principal.java`)
-- Documentação: README, roteiro de testes e registro de uso de IA
-
 
 ## Utilização de Inteligência Artificial
 
