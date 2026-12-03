@@ -111,6 +111,7 @@ MONGO_DB=locadora
 As variáveis `DB_URL`, `DB_USER` e `DB_PASSWORD` só são usadas pelo script de migração do PostgreSQL (passo 5, opção B).
 
 Importante: o `.env` não deve ser enviado ao GitHub (já está no `.gitignore`).
+
 5. Criar as coleções
 
 Execute uma das opções abaixo, sempre a partir da pasta principal do projeto.
@@ -178,7 +179,7 @@ Link do vídeo: https://youtu.be/mfoIfnwiRXQ
 
 Ana Julia Alvarenga Avancini
 
-Dayane Bernardo Rinaldi## Contribuições
+Dayane Bernardo Rinaldi
 
 
 ## Utilização de Inteligência Artificial
